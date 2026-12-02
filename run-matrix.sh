@@ -10,7 +10,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-read -r -a versions <<< "${VERSIONS:-2.4.10 2.4.20-Beta1 2.4.20-Beta2 2.4.20 2.4.21 2.5.0-Beta1}"
+read -r -a versions <<< "${VERSIONS:-2.4.10 2.4.20 2.4.21 2.5.0-Beta1 2.5.0-Beta2-117 2.5.0}"
 read -r -a modes <<< "${MODES:-new-engine new-context new-engine-disposed same-context}"
 evaluations="${EVALUATIONS:-40}"
 java_arg=()
